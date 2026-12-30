@@ -1,0 +1,10 @@
+# Build outputs & compiled binaries
+output/
+a.out
+*.out
+*.o
+animation
+main
+
+# VS Code settings (optional - remove this line if you want to back it up)
+.vscode/

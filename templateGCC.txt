@@ -1,0 +1,1 @@
+gcc -Wall -Wextra -g3 solarsystem.c -o output/solarsystem -lSDL_bgi -lSDL2 -lm && ./output/solarsystem
