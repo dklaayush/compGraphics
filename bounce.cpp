@@ -1,5 +1,3 @@
-// Bouncing ball animation using graphics.h
-// Build: g++ animation.cpp -o output/animation -lgraph   (library goes LAST)
 
 #include <graphics.h>
 #include <iostream>
@@ -21,11 +19,10 @@ int main() {
     const int totalFrames = 600;
     const int frameDelayMs = 15;
 
-    int x = 100, y = 100;   // ball centre
-    int dx = 4, dy = 3;     // speed in pixels per frame
+    int x = 100, y = 100;   
+    int dx = 4, dy = 3;     
 
     for (int frame = 0; frame < totalFrames; ++frame) {
-        // 1. Erase the previous frame
         cleardevice();
 
         // 2. Draw the current frame
@@ -41,12 +38,12 @@ int main() {
         x += dx;
         y += dy;
 
-        // 5. Bounce: reverse direction at the walls
+        
         if (x - radius <= 0 || x + radius >= maxX) dx = -dx;
         if (y - radius <= 0 || y + radius >= maxY) dy = -dy;
     }
 
-    getch();        // wait for a key before closing
+    getch();
     closegraph();
     return 0;
 }
